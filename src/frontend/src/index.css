@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* DAC Corporation Navy + Gold palette */
+    --background: 0.97 0.004 240;
+    --foreground: 0.15 0.015 265;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.015 265;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.015 265;
+
+    /* Primary = Navy */
+    --primary: 0.24 0.07 240;
+    --primary-foreground: 0.98 0 0;
+
+    /* Secondary = Light gray */
+    --secondary: 0.94 0.006 240;
+    --secondary-foreground: 0.24 0.07 240;
+
+    /* Accent = Gold */
+    --accent: 0.62 0.12 75;
+    --accent-foreground: 0.98 0 0;
+
+    --muted: 0.94 0.006 240;
+    --muted-foreground: 0.52 0.01 265;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.01 240;
+    --input: 0.88 0.01 240;
+    --ring: 0.62 0.12 75;
+
+    /* Navy tones */
+    --navy: 0.24 0.07 240;
+    --navy-dark: 0.19 0.065 240;
+    --navy-deeper: 0.14 0.06 240;
+
+    /* Gold tones */
+    --gold: 0.62 0.12 75;
+    --gold-light: 0.72 0.1 78;
+    --gold-dark: 0.52 0.1 72;
+
+    --chart-1: 0.62 0.12 75;
+    --chart-2: 0.24 0.07 240;
+    --chart-3: 0.52 0.1 72;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.24 0.07 240;
+    --sidebar-foreground: 0.985 0 0;
+    --sidebar-primary: 0.62 0.12 75;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.19 0.065 240;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 0.32 0.05 240;
+    --sidebar-ring: 0.62 0.12 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Playfair Display", serif;
+  }
+
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+
+  .bg-navy {
+    background-color: oklch(var(--navy));
+  }
+
+  .bg-navy-dark {
+    background-color: oklch(var(--navy-dark));
+  }
+
+  .bg-navy-deeper {
+    background-color: oklch(var(--navy-deeper));
+  }
+
+  .bg-gold {
+    background-color: oklch(var(--gold));
+  }
+
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+
+  .hover\:bg-gold-dark:hover {
+    background-color: oklch(var(--gold-dark));
+  }
+
+  .navy-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.19 0.065 240) 0%,
+      oklch(0.14 0.06 240) 100%
+    );
+  }
+
+  .contact-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.35 0.04 235) 0%,
+      oklch(0.52 0.09 72) 100%
+    );
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.14 0.06 240 / 0.75) 0%,
+      oklch(0.1 0.05 240 / 0.85) 100%
+    );
+  }
+}
